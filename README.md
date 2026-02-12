@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+I am reserving the 'oblivionist' handle across popular websites and package managers
+
+### Available on
+
+[] Todo
+
 <!--
 **oblivionist/oblivionist** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
